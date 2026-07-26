@@ -8,7 +8,7 @@ export default function CoursesPage() {
     queryKey: ['courses'],
     queryFn: async () => {
       try {
-        const response = await fetch('http://localhost:6969/api/courses', {
+        const response = await fetch('https://lms.moshiurrahman.online/api/courses', {
           credentials: 'include'
         });
         if (!response.ok) throw new Error('Failed to fetch courses');

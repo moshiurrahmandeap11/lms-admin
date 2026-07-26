@@ -14,7 +14,7 @@ export default function AdminLogin() {
     setError('');
 
     try {
-      const res = await fetch('http://localhost:6969/api/auth/admin/login', {
+      const res = await fetch('https://lms.moshiurrahman.online/api/auth/admin/login', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',

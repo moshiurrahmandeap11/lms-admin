@@ -8,7 +8,7 @@ export default function DashboardPage() {
     queryKey: ['systemStats'],
     queryFn: async () => {
       try {
-        const response = await fetch('http://localhost:6969/api/stats', {
+        const response = await fetch('https://lms.moshiurrahman.online/api/stats', {
           credentials: 'include'
         });
         if (!response.ok) throw new Error('Failed to fetch stats');
