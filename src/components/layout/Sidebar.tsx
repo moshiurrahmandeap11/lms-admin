@@ -7,6 +7,7 @@ export default function Sidebar() {
   const links = [
     { href: '/', label: 'Dashboard', icon: '📊' },
     { href: '/courses', label: 'Courses', icon: '📚' },
+    { href: '/teachers', label: 'Teachers', icon: '👨‍🏫' },
     { href: '/visa-applications', label: 'Visa Applications', icon: '✈️' },
   ];
 

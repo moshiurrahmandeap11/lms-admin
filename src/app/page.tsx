@@ -7,20 +7,12 @@ export default function DashboardPage() {
   const { data: stats, isLoading } = useQuery({
     queryKey: ['systemStats'],
     queryFn: async () => {
-      try {
-        const response = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'https://lms.moshiurrahman.online/api'}/stats`, {
-          credentials: 'include'
-        });
-        if (!response.ok) throw new Error('Failed to fetch stats');
-        return await response.json();
-      } catch (error) {
-        // Fallback to dummy data
-        return {
-          totalStudents: 1250,
-          totalRevenue: 45000,
-          pendingCourses: 12,
-        };
-      }
+      const response = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'https://lms.moshiurrahman.online/api'}/admin/stats`, {
+        credentials: 'include'
+      });
+      if (!response.ok) throw new Error('Failed to fetch stats');
+      const json = await response.json();
+      return json.data;
     },
   });
 

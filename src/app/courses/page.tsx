@@ -2,6 +2,7 @@
 
 import AdminLayout from '@/components/layout/AdminLayout';
 import { useQuery } from '@tanstack/react-query';
+import Link from 'next/link';
 
 export default function CoursesPage() {
   const { data: courses, isLoading } = useQuery({
@@ -30,9 +31,9 @@ export default function CoursesPage() {
       <div className="p-8">
         <div className="flex justify-between items-center mb-8">
           <h1 className="text-3xl font-bold text-[#0f172a]">Manage Courses</h1>
-          <button className="bg-[#0ea5e9] text-white px-4 py-2 rounded-md hover:bg-opacity-90 transition-colors font-medium">
+          <Link href="/courses/new" className="bg-[#0ea5e9] text-white px-4 py-2 rounded-md hover:bg-opacity-90 transition-colors font-medium inline-block">
             + Add Course
-          </button>
+          </Link>
         </div>
         
         <div className="bg-white rounded-lg shadow-sm border border-[#e2e8f0] overflow-hidden">
@@ -69,7 +70,7 @@ export default function CoursesPage() {
                     </td>
                     <td className="py-4 px-6 text-[#475569]">{course.enrolled}</td>
                     <td className="py-4 px-6 text-right space-x-3">
-                      <button className="text-[#0ea5e9] hover:underline font-medium text-sm">Edit</button>
+                      <Link href={`/courses/${course.id}/edit`} className="text-[#0ea5e9] hover:underline font-medium text-sm">Edit</Link>
                       <button className="text-red-500 hover:underline font-medium text-sm">Delete</button>
                     </td>
                   </tr>
