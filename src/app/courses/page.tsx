@@ -12,7 +12,8 @@ export default function CoursesPage() {
           credentials: 'include'
         });
         if (!response.ok) throw new Error('Failed to fetch courses');
-        return await response.json();
+        const json = await response.json();
+        return json.data || json;
       } catch (error) {
         // Fallback to dummy data
         return [
