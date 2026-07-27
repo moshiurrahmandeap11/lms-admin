@@ -4,6 +4,7 @@ import AdminLayout from '@/components/layout/AdminLayout';
 import { useRouter } from 'next/navigation';
 import { useState } from 'react';
 import Link from 'next/link';
+import axiosInstance from '@/lib/axios';
 
 export default function NewTeacherPage() {
   const router = useRouter();
@@ -29,18 +30,7 @@ export default function NewTeacherPage() {
     setError('');
 
     try {
-      const response = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'https://lms.moshiurrahman.online/api'}/teachers`, {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-        },
-        credentials: 'include',
-        body: JSON.stringify(formData),
-      });
-
-      if (!response.ok) {
-        throw new Error('Failed to create teacher');
-      }
+      await axiosInstance.post('/teachers', formData);
 
       router.push('/teachers');
     } catch (err: any) {

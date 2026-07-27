@@ -3,18 +3,15 @@
 import AdminLayout from '@/components/layout/AdminLayout';
 import { useQuery } from '@tanstack/react-query';
 import Link from 'next/link';
+import axiosInstance from '@/lib/axios';
 
 export default function CoursesPage() {
   const { data: courses, isLoading } = useQuery({
     queryKey: ['courses'],
     queryFn: async () => {
       try {
-        const response = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'https://lms.moshiurrahman.online/api'}/courses`, {
-          credentials: 'include'
-        });
-        if (!response.ok) throw new Error('Failed to fetch courses');
-        const json = await response.json();
-        return json.data || json;
+        const response = await axiosInstance.get('/courses');
+        return response.data.data || response.data;
       } catch (error) {
         // Fallback to dummy data
         return [

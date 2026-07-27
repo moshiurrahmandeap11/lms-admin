@@ -2,17 +2,14 @@
 
 import AdminLayout from '@/components/layout/AdminLayout';
 import { useQuery } from '@tanstack/react-query';
+import axiosInstance from '@/lib/axios';
 
 export default function DashboardPage() {
   const { data: stats, isLoading } = useQuery({
     queryKey: ['systemStats'],
     queryFn: async () => {
-      const response = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'https://lms.moshiurrahman.online/api'}/admin/stats`, {
-        credentials: 'include'
-      });
-      if (!response.ok) throw new Error('Failed to fetch stats');
-      const json = await response.json();
-      return json.data;
+      const response = await axiosInstance.get('/admin/stats');
+      return response.data.data;
     },
   });
 
