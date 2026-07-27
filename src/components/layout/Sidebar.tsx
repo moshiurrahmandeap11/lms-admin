@@ -7,12 +7,13 @@ export default function Sidebar() {
   const links = [
     { href: '/', label: 'Dashboard', icon: '📊' },
     { href: '/courses', label: 'Courses', icon: '📚' },
+    { href: '/visa-applications', label: 'Visa Applications', icon: '✈️' },
   ];
 
   return (
     <div className="w-64 bg-white border-r border-[#e2e8f0] flex flex-col h-full shadow-sm">
       <div className="p-6 border-b border-[#e2e8f0]">
-        <h1 className="text-xl font-bold text-[#0ea5e9]">Academic Clarity</h1>
+        <h1 className="text-xl font-bold text-[#0ea5e9]">ADMIN PORTAL</h1>
       </div>
       <nav className="flex-1 p-4 space-y-2">
         {links.map((link) => {
