@@ -74,24 +74,7 @@ export default function DashboardPage() {
                 </tr>
               </thead>
               <tbody>
-                <tr className="border-b border-slate-100 hover:bg-slate-50">
-                  <td className="p-4 text-sm font-medium text-slate-900">Sarah Jenkins</td>
-                  <td className="p-4 text-sm text-slate-600">IELTS Academic Mastery</td>
-                  <td className="p-4"><span className="bg-emerald-100 text-emerald-700 text-xs font-bold px-2 py-1 rounded">In Progress</span></td>
-                  <td className="p-4 text-sm text-slate-500">Oct 24, 2024</td>
-                </tr>
-                <tr className="border-b border-slate-100 hover:bg-slate-50">
-                  <td className="p-4 text-sm font-medium text-slate-900">Michael Chang</td>
-                  <td className="p-4 text-sm text-slate-600">Spoken English Pro</td>
-                  <td className="p-4"><span className="bg-emerald-100 text-emerald-700 text-xs font-bold px-2 py-1 rounded">In Progress</span></td>
-                  <td className="p-4 text-sm text-slate-500">Oct 23, 2024</td>
-                </tr>
-                <tr className="border-b border-slate-100 hover:bg-slate-50">
-                  <td className="p-4 text-sm font-medium text-slate-900">Elena Rossi</td>
-                  <td className="p-4 text-sm text-slate-600">Italian For Beginners</td>
-                  <td className="p-4"><span className="bg-sky-100 text-sky-700 text-xs font-bold px-2 py-1 rounded">Completed</span></td>
-                  <td className="p-4 text-sm text-slate-500">Oct 22, 2024</td>
-                </tr>
+                {/* Real data will be mapped here */}
               </tbody>
             </table>
           </div>
@@ -100,44 +83,7 @@ export default function DashboardPage() {
           <div className="bg-white rounded-xl shadow-sm border border-[#e2e8f0] p-6">
             <h2 className="text-lg font-bold text-slate-900 mb-6">Recent Activity</h2>
             <div className="space-y-6 relative before:absolute before:inset-0 before:ml-5 before:-translate-x-px md:before:mx-auto md:before:translate-x-0 before:h-full before:w-0.5 before:bg-gradient-to-b before:from-transparent before:via-slate-200 before:to-transparent">
-              <div className="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
-                <div className="flex items-center justify-center w-10 h-10 rounded-full border border-white bg-slate-100 group-[.is-active]:bg-sky-500 text-slate-500 group-[.is-active]:text-emerald-50 shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
-                  <span className="text-xs">💰</span>
-                </div>
-                <div className="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] bg-white p-4 rounded border border-slate-200 shadow">
-                  <div className="flex items-center justify-between mb-1">
-                    <div className="font-bold text-slate-900 text-sm">New Payment</div>
-                    <time className="text-xs font-medium text-slate-500">Just now</time>
-                  </div>
-                  <div className="text-slate-500 text-sm">$199 from Sarah Jenkins</div>
-                </div>
-              </div>
-
-              <div className="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
-                <div className="flex items-center justify-center w-10 h-10 rounded-full border border-white bg-slate-100 group-[.is-active]:bg-teal-500 text-slate-500 group-[.is-active]:text-emerald-50 shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
-                  <span className="text-xs">✈️</span>
-                </div>
-                <div className="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] bg-white p-4 rounded border border-slate-200 shadow">
-                  <div className="flex items-center justify-between mb-1">
-                    <div className="font-bold text-slate-900 text-sm">Visa Upload</div>
-                    <time className="text-xs font-medium text-slate-500">2h ago</time>
-                  </div>
-                  <div className="text-slate-500 text-sm">Jane Smith uploaded Passport</div>
-                </div>
-              </div>
-              
-              <div className="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
-                <div className="flex items-center justify-center w-10 h-10 rounded-full border border-white bg-slate-100 text-slate-500 shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
-                  <span className="text-xs">👤</span>
-                </div>
-                <div className="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] bg-white p-4 rounded border border-slate-200 shadow">
-                  <div className="flex items-center justify-between mb-1">
-                    <div className="font-bold text-slate-900 text-sm">New Signup</div>
-                    <time className="text-xs font-medium text-slate-500">5h ago</time>
-                  </div>
-                  <div className="text-slate-500 text-sm">Elena Rossi joined</div>
-                </div>
-              </div>
+              {/* Real activity data will be mapped here */}
             </div>
           </div>
         </div>
